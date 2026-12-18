@@ -1,0 +1,23 @@
+{
+  "categories": ["continental", "fictional"],
+  "id": "Riverlands",
+  "map": {
+    "height": 1580,
+    "num_land_tiles": 1609954,
+    "width": 1580
+  },
+  "map16x": {
+    "height": 395,
+    "num_land_tiles": 97943,
+    "width": 395
+  },
+  "map4x": {
+    "height": 790,
+    "num_land_tiles": 398846,
+    "width": 790
+  },
+  "multiplayer_frequency": 4,
+  "name": "Riverlands",
+  "nations": [],
+  "translation_key": "map.riverlands"
+}
