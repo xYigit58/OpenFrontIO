@@ -1,0 +1,11 @@
+{
+  "id": "Riverlands",
+  "name": "Riverlands",
+  "translation_key": "map.riverlands",
+  "categories": [
+    "continental",
+    "fictional"
+  ],
+  "multiplayer_frequency": 4,
+  "nations": []
+}
